@@ -16,7 +16,7 @@
   <rect x="0.5" y="0.5" width="999" height="169" rx="12" fill="#161b22" stroke="#30363d"/>
   <text class="title" x="24" y="36">Lenguajes más usados</text>
   <clipPath id="bar"><rect x="24" y="56" width="952" height="14" rx="7"/></clipPath>
-  <g clip-path="url(#bar)"><rect x="24.00" y="56" width="573.70" height="14" fill="#f1e05a"/><rect x="597.70" y="56" width="211.05" height="14" fill="#7355dd"/><rect x="808.74" y="56" width="128.38" height="14" fill="#663399"/><rect x="937.13" y="56" width="31.34" height="14" fill="#41b883"/><rect x="968.47" y="56" width="7.08" height="14" fill="#e34c26"/><rect x="975.55" y="56" width="0.45" height="14" fill="#8b949e"/></g>
+  <g clip-path="url(#bar)"><rect x="24.00" y="56" width="573.71" height="14" fill="#f1e05a"/><rect x="597.71" y="56" width="211.04" height="14" fill="#7355dd"/><rect x="808.75" y="56" width="128.38" height="14" fill="#663399"/><rect x="937.13" y="56" width="31.34" height="14" fill="#41b883"/><rect x="968.47" y="56" width="7.08" height="14" fill="#e34c26"/><rect x="975.55" y="56" width="0.45" height="14" fill="#8b949e"/></g>
   
   <circle cx="30" cy="98" r="6" fill="#f1e05a"/>
   <text x="44" y="102" font-size="14">JavaScript</text>
