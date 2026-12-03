@@ -16,23 +16,23 @@
   <rect x="0.5" y="0.5" width="999" height="169" rx="12" fill="#161b22" stroke="#30363d"/>
   <text class="title" x="24" y="36">Lenguajes más usados</text>
   <clipPath id="bar"><rect x="24" y="56" width="952" height="14" rx="7"/></clipPath>
-  <g clip-path="url(#bar)"><rect x="24.00" y="56" width="573.71" height="14" fill="#f1e05a"/><rect x="597.71" y="56" width="211.04" height="14" fill="#7355dd"/><rect x="808.75" y="56" width="128.38" height="14" fill="#663399"/><rect x="937.13" y="56" width="31.34" height="14" fill="#41b883"/><rect x="968.47" y="56" width="7.08" height="14" fill="#e34c26"/><rect x="975.55" y="56" width="0.45" height="14" fill="#8b949e"/></g>
+  <g clip-path="url(#bar)"><rect x="24.00" y="56" width="642.92" height="14" fill="#f1e05a"/><rect x="666.92" y="56" width="168.81" height="14" fill="#7355dd"/><rect x="835.73" y="56" width="109.18" height="14" fill="#663399"/><rect x="944.91" y="56" width="25.07" height="14" fill="#41b883"/><rect x="969.97" y="56" width="5.66" height="14" fill="#e34c26"/><rect x="975.64" y="56" width="0.36" height="14" fill="#8b949e"/></g>
   
   <circle cx="30" cy="98" r="6" fill="#f1e05a"/>
   <text x="44" y="102" font-size="14">JavaScript</text>
-  <text class="muted" x="324" y="102" text-anchor="end">60.3%</text>
+  <text class="muted" x="324" y="102" text-anchor="end">67.5%</text>
   <circle cx="350" cy="98" r="6" fill="#7355dd"/>
   <text x="364" y="102" font-size="14">C#</text>
-  <text class="muted" x="644" y="102" text-anchor="end">22.2%</text>
+  <text class="muted" x="644" y="102" text-anchor="end">17.7%</text>
   <circle cx="670" cy="98" r="6" fill="#663399"/>
   <text x="684" y="102" font-size="14">CSS</text>
-  <text class="muted" x="964" y="102" text-anchor="end">13.5%</text>
+  <text class="muted" x="964" y="102" text-anchor="end">11.5%</text>
   <circle cx="30" cy="126" r="6" fill="#41b883"/>
   <text x="44" y="130" font-size="14">Vue</text>
-  <text class="muted" x="324" y="130" text-anchor="end">3.3%</text>
+  <text class="muted" x="324" y="130" text-anchor="end">2.6%</text>
   <circle cx="350" cy="126" r="6" fill="#e34c26"/>
   <text x="364" y="130" font-size="14">HTML</text>
-  <text class="muted" x="644" y="130" text-anchor="end">0.7%</text>
+  <text class="muted" x="644" y="130" text-anchor="end">0.6%</text>
   <circle cx="670" cy="126" r="6" fill="#8b949e"/>
   <text x="684" y="130" font-size="14">Otros</text>
   <text class="muted" x="964" y="130" text-anchor="end">0.0%</text>
