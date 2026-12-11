@@ -29,5 +29,5 @@
 </p>
 
 <p align="center">
-  <sub>Métricas generadas automáticamente cada día · última actualización 2026-12-10</sub>
+  <sub>Métricas generadas automáticamente cada día · última actualización 2026-12-11</sub>
 </p>
